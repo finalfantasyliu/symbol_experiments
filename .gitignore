@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Xcode
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+
+# Build output
+build/
+*.o
+*.so
+*.dylib
+*.a
+*.out
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Thumbnails
+.__afs*
